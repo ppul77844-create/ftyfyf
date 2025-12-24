@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>ММА-секция Тимурчика</title>
+
+    <!-- Простые стили, как у студента -->
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #111;
+            color: #fff;
+        }
+
+        header {
+            background: #000;
+            padding: 20px;
+            text-align: center;
+            position: fixed;
+            width: 100%;
+            top: 0;
+        }
+
+        header a {
+            color: #fff;
+            margin: 0 10px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        section {
+            height: 100vh; /* один экран */
+            padding: 100px 40px;
+            box-sizing: border-box;
+        }
+
+        h1, h2 {
+            color: #e63946;
+        }
+
+        .screen1 {
+            background: url("https://images.unsplash.com/photo-1599058917212-d750089bc07b") center/cover;
+        }
+
+        .screen2 {
+            background-color: #1a1a1a;
+        }
+
+        .screen3 {
+            background-color: #222;
+        }
+
+        .screen4 {
+            background-color: #1a1a1a;
+        }
+
+        .screen5 {
+            background-color: #000;
+            text-align: center;
+        }
+
+        .card {
+            background: #333;
+            padding: 20px;
+            margin: 10px 0;
+            border-radius: 10px;
+        }
+
+        button {
+            background: #e63946;
+            border: none;
+            padding: 15px 30px;
+            color: #fff;
+            font-size: 16px;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+
+        footer {
+            margin-top: 40px;
+            color: #aaa;
+        }
+    </style>
+</head>
+<body>
+
+<!-- Навигация -->
+<header>
+    <a href="#home">Главная</a>
+    <a href="#about">О секции</a>
+    <a href="#coach">Тренер</a>
+    <a href="#schedule">Расписание</a>
+    <a href="#contacts">Контакты</a>
+</header>
+
+<!-- Экран 1 -->
+<section class="screen1" id="home">
+    <h1>ММА-секция Тимурчика</h1>
+    <p>
+        Добро пожаловать в лучшую ММА-секцию района 💪  
+        Здесь мы тренируем силу, характер и уважение.
+    </p>
+    <p>
+        Подходит для новичков и тех, кто уже в теме.
+    </p>
+</section>
+
+<!-- Экран 2 -->
+<section class="screen2" id="about">
+    <h2>О нашей секции</h2>
+
+    <div class="card">
+        <p>
+            ММА-секция Тимурчика — это место, где каждый может
+            попробовать себя в смешанных единоборствах.
+        </p>
+    </div>
+
+    <div class="card">
+        <p>
+            Мы изучаем ударную технику, борьбу и работу в партере.
+            Без понтов, но с результатом.
+        </p>
+    </div>
+
+    <div class="card">
+        <p>
+            Главное — дисциплина, регулярность и желание стать лучше.
+        </p>
+    </div>
+</section>
+
+<!-- Экран 3 -->
+<section class="screen3" id="coach">
+    <h2>Наш тренер</h2>
+
+    <p>
+        Тимурчик — опытный боец и тренер с большим стажем.
+    </p>
+
+    <ul>
+        <li>🏆 Призёр региональных турниров</li>
+        <li>🥋 Опыт тренировок более 7 лет</li>
+        <li>🔥 Индивидуальный подход</li>
+    </ul>
+
+    <p>
+        Тимурчик следит за техникой, безопасностью и атмосферой в зале.
+    </p>
+</section>
+
+<!-- Экран 4 -->
+<section class="screen4" id="schedule">
+    <h2>Расписание тренировок</h2>
+
+    <div class="card">
+        <p>Понедельник — 19:00–21:00</p>
+        <p>Среда — 19:00–21:00</p>
+        <p>Пятница — 18:00–20:00</p>
+    </div>
+
+    <div class="card">
+        <p>
+            Тренировки проходят в спортивном зале №3.
+        </p>
+        <p>
+            Форма: шорты, футболка, желание тренироваться 🙂
+        </p>
+    </div>
+</section>
+
+<!-- Экран 5 -->
+<section class="screen5" id="contacts">
+    <h2>Контакты</h2>
+
+    <p>📍 Адрес: ул. Спортивная, 12</p>
+    <p>📞 Телефон: +7 (900) 123-45-67</p>
+    <p>📧 Email: mma.timurchik@mail.ru</p>
+
+    <button>Записаться на тренировку</button>
+<footer>
+        <p>© 2025 ММА-секция Тимурчика</p>
+    </footer>
+</section>
+
+</body>
+</html>
